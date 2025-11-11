@@ -1,0 +1,20 @@
+0 verbose cli /Users/thrivebrands/.nvm/versions/node/v22.19.0/bin/node /Users/thrivebrands/.nvm/versions/node/v22.19.0/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:/Users/thrivebrands/.nvm/versions/node/v22.19.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/thrivebrands/Desktop/DLC-Portal/frontend/.npmrc
+5 silly config load:file:/Users/thrivebrands/.npmrc
+6 silly config load:file:/Users/thrivebrands/.nvm/versions/node/v22.19.0/etc/npmrc
+7 verbose title npm set cache /Users/thrivebrands/Desktop/DLC-Portal/.npm-cache
+8 verbose argv "set" "cache" "/Users/thrivebrands/Desktop/DLC-Portal/.npm-cache" "--location" "project"
+9 verbose logfile logs-max:10 dir:/Users/thrivebrands/Desktop/DLC-Portal/.npm-cache/_logs/2025-10-29T09_00_37_179Z-
+10 verbose logfile /Users/thrivebrands/Desktop/DLC-Portal/.npm-cache/_logs/2025-10-29T09_00_37_179Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 info config set "cache" "/Users/thrivebrands/Desktop/DLC-Portal/.npm-cache"
+14 verbose cwd /Users/thrivebrands/Desktop/DLC-Portal/frontend
+15 verbose os Darwin 24.6.0
+16 verbose node v22.19.0
+17 verbose npm  v10.9.3
+18 verbose exit 0
+19 info ok
